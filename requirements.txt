@@ -1,0 +1,25 @@
+# Core dependencies for RAG Pipeline
+numpy>=1.24.0
+faiss-cpu>=1.7.4
+sentence-transformers>=2.2.2
+tiktoken>=0.5.0
+requests>=2.31.0
+
+# LangChain dependencies
+langchain>=0.1.0
+langchain-community>=0.0.20
+
+# Web framework
+fastapi>=0.100.0
+uvicorn[standard]>=0.23.0
+python-multipart>=0.0.6
+
+# Document processing
+pypdf>=3.15.0
+
+# Optional deployment (Modal.com)
+modal>=0.56.0
+
+# Optional development/testing dependencies
+# pytest>=7.4.0
+# pytest-asyncio>=0.21.0
